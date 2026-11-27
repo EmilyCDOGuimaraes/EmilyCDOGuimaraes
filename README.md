@@ -14,8 +14,8 @@ Based in Canada · Learning in public · Building weird little tools
 
 - 🏒 **Yahoo Fantasy + Claude**: connected Claude to my fantasy hockey and baseball leagues through a local MCP server · [repo](https://github.com/EmilyCDOGuimaraes/yahoo-fantasy-claude-mcp)
 - 📊 **Biweekly budget tracker**: designed for anxious, overwhelmed users
-- 🔄 **ETL pipeline in Python**: generates personalised messages from user data and outputs JSON · [repo](https://github.com/EmilyCDOGuimaraes/totvs-engenharia-dados-dio)
-- ☁️ **AWS cost-reduction plan**: EC2, S3 and RDS for a fictional pharmacy chain · [repo](https://github.com/EmilyCDOGuimaraes/reducao-custos-farmacia-aws)
+- 🔄 **ETL pipeline in Python**: generates personalised messages from user data and outputs JSON · [repo](https://github.com/EmilyCDOGuimaraes/totvs-data-engineering-dio)
+- ☁️ **AWS cost-reduction plan**: EC2, S3 and RDS for a fictional pharmacy chain · [repo](https://github.com/EmilyCDOGuimaraes/totvs-data-engineering-dio)
 
 ## 🚧 What I'm Learning
 
