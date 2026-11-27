@@ -2,8 +2,8 @@
 
 # Hi, I'm Emily 👋
 
-**Project and delivery person who builds little tools to make life easier**
-Delivery & change in B2B media · PRINCE2 & Agile certified · Hands-on with AI
+**Project and delivery person who builds little tools to make life easier**<br>
+Delivery & change in B2B media · PRINCE2 & Agile certified · Hands-on with AI<br>
 Based in Canada · Learning in public · Building weird little tools
 
 </div>
